@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<theme>
+  <view name="system">
+    <image name="harbor">
+      <pos>0 0</pos>
+      <size>1 1</size>
+      <path>./art/harbor.png</path>
+      <zIndex>0</zIndex>
+    </image>
+    <text name="heading">
+      <pos>0.505 0.043</pos>
+      <size>0.46 0.09</size>
+      <fontSize>0.041</fontSize>
+      <color>61EFDB</color>
+      <letterCase>uppercase</letterCase>
+      <text>SYSTEM SELECT</text>
+      <zIndex>20</zIndex>
+    </text>
+    <textlist name="library">
+      <pos>0.455 0.184</pos>
+      <size>0.508 0.68</size>
+      <fontSize>0.041</fontSize>
+      <lineSpacing>1.8</lineSpacing>
+      <horizontalMargin>0.014</horizontalMargin>
+      <horizontalAlignment>left</horizontalAlignment>
+      <selectorColor>61EFDB</selectorColor>
+      <selectorColorEnd>92FBE2</selectorColorEnd>
+      <primaryColor>F5F1FF</primaryColor>
+      <secondaryColor>FFC285</secondaryColor>
+      <selectedColor>101126</selectedColor>
+      <selectedSecondaryColor>101126</selectedSecondaryColor>
+      <zIndex>30</zIndex>
+    </textlist>
+    <text name="total">
+      <pos>0.036 0.744</pos>
+      <size>0.35 0.083</size>
+      <horizontalAlignment>center</horizontalAlignment>
+      <backgroundColor>101126F0</backgroundColor>
+      <systemdata>gamecountGames</systemdata>
+      <fontSize>0.042</fontSize>
+      <color>FFFFFF</color>
+      <zIndex>20</zIndex>
+    </text>
+    <helpsystem name="controls">
+      <pos>0.035 0.945</pos>
+      <origin>0 0.5</origin>
+      <textColor>E6DFF6</textColor>
+      <iconColor>61EFDB</iconColor>
+      <fontSize>0.031</fontSize>
+    </helpsystem>
+  </view>
+  <view name="gamelist">
+    <image name="harbor">
+      <pos>0 0</pos>
+      <size>1 1</size>
+      <path>./art/harbor.png</path>
+      <zIndex>0</zIndex>
+    </image>
+    <text name="heading">
+      <pos>0.505 0.043</pos>
+      <size>0.46 0.09</size>
+      <fontSize>0.041</fontSize>
+      <color>61EFDB</color>
+      <letterCase>uppercase</letterCase>
+      <text>${system.fullName}</text>
+      <zIndex>20</zIndex>
+    </text>
+    <textlist name="library">
+      <pos>0.455 0.184</pos>
+      <size>0.508 0.68</size>
+      <fontSize>0.041</fontSize>
+      <lineSpacing>1.8</lineSpacing>
+      <horizontalMargin>0.014</horizontalMargin>
+      <horizontalAlignment>left</horizontalAlignment>
+      <selectorColor>61EFDB</selectorColor>
+      <selectorColorEnd>92FBE2</selectorColorEnd>
+      <primaryColor>F5F1FF</primaryColor>
+      <secondaryColor>FFC285</secondaryColor>
+      <selectedColor>101126</selectedColor>
+      <selectedSecondaryColor>101126</selectedSecondaryColor>
+      <zIndex>30</zIndex>
+    </textlist>
+    <image name="sleeve">
+      <pos>0.21 0.526</pos>
+      <origin>0.5 0.5</origin>
+      <maxSize>0.335 0.605</maxSize>
+      <imageType>cover, titlescreen, screenshot</imageType>
+      <zIndex>20</zIndex>
+    </image>
+    <helpsystem name="controls">
+      <pos>0.035 0.945</pos>
+      <origin>0 0.5</origin>
+      <textColor>E6DFF6</textColor>
+      <iconColor>61EFDB</iconColor>
+      <fontSize>0.031</fontSize>
+    </helpsystem>
+  </view>
+</theme>
