@@ -28,3 +28,12 @@ With [Android platform tools](https://developer.android.com/tools/releases/platf
 ~~~
 
 If adb is outside PATH, add -Adb followed by its full path in quotes. Use -WhatIf for a connection check. The script expects one USB-connected RP6, refuses to replace an existing app, and copies the theme to internal storage under ES-DE/themes. It replaces matching theme files in that folder. Finish first-run setup in ES-DE as described above. Turn USB debugging off when finished.
+## Daijishō edition
+
+[Download the wallpaper ZIP](https://github.com/LeeAmbrosePark/afterglow-rp6-es-de/raw/main/Afterglow-Daijisho.zip) or [browse the pack](daijisho). This edition works independently of ES-DE.
+
+![Ten sunset colorways](daijisho/preview.jpg)
+
+Extract the ZIP under Download on Android. In Daijishō, open Library, select a platform, tap its pencil, then choose **Wallpaper settings → Select**. Pick the matching PNG and tap **Save**. For example, use gc.png for GameCube and 3ds.png for Nintendo 3DS. Repeat for each system. In Settings → Appearance, choose Dark and enable Pure dark for an OLED background.
+
+Each 1920 × 1080 wallpaper leaves the lower left clear for the game count and controls. The folder also includes a generic waterfront fallback and a Daijishō pack index. The in-app online catalogue is managed separately by the Daijishō project.
