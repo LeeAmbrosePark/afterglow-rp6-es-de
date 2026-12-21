@@ -16,3 +16,15 @@ The preview is a design mockup. ES-DE supplies the actual names, counts, fonts a
 The theme works across all systems ES-DE detects, including collections. Android emulator associations and RetroArch cores are configured separately. If a game does not launch, check ES-DE’s alternative emulator settings and the emulator’s folder permissions.
 
 Only theme assets are included. No games, emulator binaries, firmware, keys or personal library data.
+
+## Optional Windows installer for Retroid Pocket 6
+
+Get the Android APK from [ES-DE on Patreon](https://www.patreon.com/cw/es_de/membership) and save it outside the repository. Only use the official APK. The script installs the file you supply and does not authenticate its publisher. ES-DE asks users to keep APKs and private download links out of public repositories.
+
+With [Android platform tools](https://developer.android.com/tools/releases/platform-tools) available, enable USB debugging and authorize the PC on the RP6. From this extracted folder, run in PowerShell with your actual APK filename.
+
+~~~powershell
+.\Install-RP6.ps1 -Apk "$HOME\Downloads\ES-DE.apk" -Confirm
+~~~
+
+If adb is outside PATH, add -Adb followed by its full path in quotes. Use -WhatIf for a connection check. The script expects one USB-connected RP6, refuses to replace an existing app, and copies the theme to internal storage under ES-DE/themes. It replaces matching theme files in that folder. Finish first-run setup in ES-DE as described above. Turn USB debugging off when finished.
